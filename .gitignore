@@ -1,3 +1,15 @@
-/main.alia
+/main.ali
 /main.exe
 /main.o
+/patient.ali
+/patient.exe
+/patient.o
+/medecin.ali
+/medecin.o
+/medecin.exe
+/centre.ali
+/centre.exe
+/centre.o
+/outils.ali
+/outils.exe
+/outils.o
